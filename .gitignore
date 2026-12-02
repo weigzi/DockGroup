@@ -1,0 +1,10 @@
+# 构建产物
+dist/
+
+# macOS
+.DS_Store
+
+# 编辑器 / IDE
+*.swp
+.idea/
+.vscode/
